@@ -20,6 +20,10 @@
       "pookjw/HermesEnabler",
       "dream-num/univer",
       "kajisho5/ffmpeg-skill"
+    ],
+    "2026-12-01": [
+      "n8n-io/nod",
+      "obsidianmd/obsidian-skills"
     ]
   }
 }
