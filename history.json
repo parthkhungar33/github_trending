@@ -24,6 +24,18 @@
     "2026-12-01": [
       "n8n-io/nod",
       "obsidianmd/obsidian-skills"
+    ],
+    "2026-12-02": [
+      "libracoder/kiri",
+      "janestreet/agent_skills",
+      "erkamyaman/rust-anything",
+      "Minireel/HGhub",
+      "ersinkoc/phonebox",
+      "huami1314/GestaltX",
+      "xcl-dev/xcl",
+      "4lwayz/portwatch-vi",
+      "KKKKhazix/agent-autoloop",
+      "Hut-hzf/ung220z-tool"
     ]
   }
 }
