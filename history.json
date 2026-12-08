@@ -36,6 +36,18 @@
       "4lwayz/portwatch-vi",
       "KKKKhazix/agent-autoloop",
       "Hut-hzf/ung220z-tool"
+    ],
+    "2026-12-08": [
+      "anthropics/formal-math",
+      "VoltAgent/awesome-design-md",
+      "thesysdev/openui",
+      "stablyai/orca",
+      "p-e-w/heretic",
+      "kunkundi/crossdesk",
+      "zhouxiaoka/autoclip",
+      "cathrynlavery/diagram-design",
+      "jesdga95/basalt",
+      "cursor/plugins"
     ]
   }
 }
