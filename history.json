@@ -60,6 +60,14 @@
       "PurpleDoubleD/locally-uncensored",
       "unslothai/unsloth",
       "andrewyng/openworker"
+    ],
+    "2026-12-16": [
+      "hindsightai/hindsight",
+      "forcedotcom/sf-skills",
+      "NousResearch/hermes-agent",
+      "flectar/mail",
+      "DietrichGebert/ponytail",
+      "tt-a1i/archify"
     ]
   }
 }
