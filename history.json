@@ -48,6 +48,18 @@
       "cathrynlavery/diagram-design",
       "jesdga95/basalt",
       "cursor/plugins"
+    ],
+    "2026-12-15": [
+      "magnitudedev/magnitude",
+      "mksglu/context-mode",
+      "langbot-app/LangBot",
+      "RinDig/icm-architect",
+      "BitterSecurity/Decepticon",
+      "koala73/worldmonitor",
+      "Niko1221/Strata",
+      "PurpleDoubleD/locally-uncensored",
+      "unslothai/unsloth",
+      "andrewyng/openworker"
     ]
   }
 }
