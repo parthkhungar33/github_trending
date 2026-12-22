@@ -68,6 +68,18 @@
       "flectar/mail",
       "DietrichGebert/ponytail",
       "tt-a1i/archify"
+    ],
+    "2026-12-22": [
+      "Leonxlnx/cinetic",
+      "openai/plugins",
+      "shanraisshan/claude-code-best-practice",
+      "twobirdsfly/Hentai-Park",
+      "Ray-lea/Argus",
+      "google-gemini/gemini-skills",
+      "deepseek-ai/3FS",
+      "mattpocock/skills",
+      "horizon-rust/horizon",
+      "fastrepl/anarlog"
     ]
   }
 }
