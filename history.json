@@ -80,6 +80,18 @@
       "mattpocock/skills",
       "horizon-rust/horizon",
       "fastrepl/anarlog"
+    ],
+    "2026-12-29": [
+      "Thysrael/Horizon",
+      "google/GNM",
+      "kalil0321/reverse-api-engineer",
+      "openhackai/OpenHack",
+      "HKUDS/Vibe-Trading",
+      "hacksider/Deep-Live-Cam",
+      "mlflow/mlflow",
+      "0x0funky/agent-sprite-forge",
+      "Jakubantalik/transitions.dev",
+      "nextlevelbuilder/ui-ux-pro-max-skill"
     ]
   }
 }
